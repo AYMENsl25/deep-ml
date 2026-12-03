@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:42:54.431Z",
+  "generated_at": "2026-12-03T10:57:06.411Z",
   "items": {
     "problem:44": {
       "kind": "problem",
@@ -130,6 +130,19 @@
       "last_pushed_at": "2026-12-01T09:42:48.290Z",
       "language": "python",
       "lines": 11
+    },
+    "problem:53": {
+      "kind": "problem",
+      "id": "53",
+      "title": "Implement Self-Attention Mechanism",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/53",
+      "path": "problems/0053-implement-self-attention-mechanism",
+      "first_solved_at": "2026-12-03T10:57:04.710Z",
+      "last_pushed_at": "2026-12-03T10:57:04.710Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
